@@ -217,115 +217,108 @@
 
     <script>
         const DICTIONARIES = {
-         
-{
-  4: [
-    "CAOS", "MITO", "EROE", "FATO", "BUIO",
-    "GELO", "OASI", "ARTE", "DATO", "IENA",
-    "LUNA", "NERO", "PANE", "RISO", "SOLE",
-    "TEMA", "URTO", "VERO", "ZERO", "ALBA",
-    "AGIO", "AMOR", "ANNO", "BARA", "BAVA",
-    "CANE", "CAPO", "CASA", "CERA", "CURA",
-    "DADO", "DAMA", "DOLO", "ERBA", "FAME",
-    "FARO", "FILO", "FINE", "FUMO", "GARA",
-    "GOLA", "LAGO", "LATO", "LAVA", "LINO",
-    "LUCE", "MARE", "MELA", "MOTO", "MURO",
-    "NAVE", "NEVE", "NIDO", "NOCE", "NOTA",
-    "ONDA", "ORLO", "ORSA", "OSSO", "PESO",
-    "PINO", "PIPA", "PIRA", "POLO", "PRUA",
-    "RANA", "RASO", "RETE", "RIVA", "ROSA",
-    "RUPE", "SALA", "SALE", "SEME", "SETA",
-    "SERA", "SITO", "SUDA", "TANA", "TELA",
-    "TOPO", "TUTA", "UOMO", "UOVA", "VAGO",
-    "VELO", "VINO", "VITA", "VOCE", "VOLI",
-    "ZONA"
-  ],
-
-  5: [
-    "XENON", "ZOLFO", "QUASI", "AMPIO", "BOZZA",
-    "CEFFO", "DRAGA", "ELUDA", "FIORE", "GIGLI",
-    "LICEI", "MUFFA", "NESSI", "OVVIO", "PIEVE",
-    "ACETO", "ACUME", "ALBUM", "ALICE", "ALTRO",
-    "AMARE", "AMICO", "ANIMA", "ARIDO", "ASILO",
-    "ASTRO", "AVENA", "BALLO", "BANCO", "BARCA",
-    "BELLO", "BIRRA", "BORGO", "BRAVO", "BREVE",
-    "BRUNO", "BULBO", "BURRO", "CALDO", "CAMPO",
-    "CANTO", "CARNE", "CARTA", "CEDRO", "CENNO",
-    "CERTO", "CIELO", "CINTO", "CIRCO", "CITTA",
-    "CLIMA", "COBRA", "COLPA", "CONTO", "CORDA",
-    "CORPO", "COSTA", "COTTO", "CREDO", "CROCE",
-    "DANZA", "DELTA", "DENSO", "DONNA", "DORSO",
-    "DOTTO", "DUOMO", "ETICA", "FALSO", "FANGO",
-    "FATTO", "FELCE", "FELPA", "FERRO", "FESTA",
-    "FIABA", "FIRMA", "FOLTO", "FORNO", "FORTE",
-    "FOSSO", "FRATE", "FRENO", "FRIGO", "FURBO",
-    "GAMBA", "GATTO", "GELSO", "GENIO", "GENTE",
-    "GESTO", "GIOCO", "GOMMA", "GRANO", "GRAVE",
-    "GRIDO", "GUIDA", "ISOLA", "LADRO", "LARGO",
-    "LATTE", "LEGNO", "LETTO", "LIBRO", "LIMBO",
-    "LOTTA", "MADRE", "MAGRO", "MARCA", "MASSA",
-    "MATTO", "MELMA", "MENTE", "MERCE", "METRO",
-    "MICIO", "MIELE", "MOLTO", "MONDO", "MONTE",
-    "MORBO", "MORSA", "MOSSA", "MOTTO", "NINFA",
-    "NOTTE", "OCCHI", "ODORE", "OLIVA", "OMBRA",
-    "ORATA", "ORMAI", "OSARE", "OSTIA", "PACCO",
-    "PADRE", "PAESE", "PALCO", "PALLA", "PALMA",
-    "PANCA", "PANDA", "PAPPA", "PARCO", "PARTE",
-    "PASTA", "PATTO", "PAURA", "PEGNO", "PELLE",
-    "PENNA", "PERLA", "PESCA", "PIANO", "PIEDE",
-    "PIEGA", "PIENA", "PINZA", "PISTA", "PIZZA",
-    "POETA", "POLLO", "POMPA", "PONTE", "PORTA",
-    "POSTO", "PRATO", "PREDA", "PREGO", "PRIMO",
-    "PROVA", "PUNTO", "QUOTA", "RADIO", "RAGNO",
-    "RAMPA", "REGNO", "RENNA", "RESTO", "RICCO",
-    "RISMA", "RISSA", "RITMO", "ROBOT", "ROMBO",
-    "RONDA", "ROSSO", "SACCO", "SALDO", "SALTO",
-    "SALVE", "SANTO", "SASSO", "SCALA", "SCALO",
-    "SCENA", "SCOPA", "SCURO", "SEDIA", "SEGNO",
-    "SELVA", "SENSO", "SERIO", "SERVO", "SETTA",
-    "SIGLA", "SOGNO", "SOLCO", "SONNO", "SORTE",
-    "SPADA", "SPESA", "SPORT", "STADI", "STATO",
-    "STILE", "STIMA", "STIVA", "STOLA", "SUONO",
-    "SUPER", "TACCO", "TALPA", "TANGO", "TAPPO",
-    "TARDO", "TASTO", "TEMPO", "TENDA", "TERZO",
-    "TESTA", "TETTO", "TIGRE", "TINTA", "TIRSO",
-    "TOLTO", "TONDO", "TORRE", "TRAMA", "TRENO",
-    "TRIBU", "TRONO", "TROTA", "TURNO", "UNICO",
-    "VALLE", "VASTO", "VERDE", "VERSO", "VETRO",
-    "VILLA", "VISTA", "VOLPE", "VOTAR", "ZAMPA",
-    "ZEBRA", "ZITTO", "ZUPPA"
-  ],
-
-  6: [
-    "ABISSO", "IGNAVO", "ONESTO", "SANGUE",
-    "SQUAMA", "UTOPIA", "BRULLO", "CHIOSA",
-    "DEDALO", "EMPITO", "BIANCO", "CENTRO",
-    "DIVANO", "ESTATE", "SFINGE", "FLUTTO",
-    "IMBUTO", "ACACIA", "ACCISA", "ACERBO",
-    "ADATTO", "AFFARE", "AFFETTO", "AGENTE",
-    "ALBERO", "ALCOVA", "ALLARME", "AMICHE",
-    "ANANAS", "ANATRA", "ANTICO", "APERTA",
-    "APOLLO", "APPENA", "ARATRO", "ARGINE",
-    "ARMATA", "ARTICO",
-    "ASTUTO", "ATLETA", "AUTORE", "AVANTI",
-    "AZIONE", "BACINO", "BALENA", "BARILE",
-    "BOLIDE", "BRANCO",
-    "BREZZA", "BRONZO", "CABINA",
-    "CADERE", "CADUTA", "CALCIO", "CALORE",
-    "CAMERA", "CAPITA", "CARICA", "CASINO",
-    "CASTRO", "CELARE", "CENERE", "CHIAMO",
-    "CHIAVE", "CHIEDO", "CHIESA", "CHIODO",
-    "CINEMA", "CINQUE", "CITARE", "CLASSE",
-    "COLORE", "COMETA", "COMICO", "COMODO",
-    "CORONA",
-    "CREARE", "CUPOLA", "CURARE",
-    "CURATO", "DEBOLE", "DECISO", "DECORO",
-    "DENTRO", "DIFESA", 
-    "DONARE", "DOVEVA", "DRITTO", "DURATA",
-    "ELENCO", "ENORME",
-    "ESATTO", "ESISTE", "ESSERE", "ESTESO"
-  ]
-};
+            4: [
+                "CAOS", "MITO", "EROE", "FATO", "BUIO",
+                "GELO", "OASI", "ARTE", "DATO", "IENA",
+                "LUNA", "NERO", "PANE", "RISO", "SOLE",
+                "TEMA", "URTO", "VERO", "ZERO", "ALBA",
+                "AGIO", "AMOR", "ANNO", "BARA", "BAVA",
+                "CANE", "CAPO", "CASA", "CERA", "CURA",
+                "DADO", "DAMA", "DOLO", "ERBA", "FAME",
+                "FARO", "FILO", "FINE", "FUMO", "GARA",
+                "GOLA", "LAGO", "LATO", "LAVA", "LINO",
+                "LUCE", "MARE", "MELA", "MOTO", "MURO",
+                "NAVE", "NEVE", "NIDO", "NOCE", "NOTA",
+                "ONDA", "ORLO", "ORSA", "OSSO", "PESO",
+                "PINO", "PIPA", "PIRA", "POLO", "PRUA",
+                "RANA", "RASO", "RETE", "RIVA", "ROSA",
+                "RUPE", "SALA", "SALE", "SEME", "SETA",
+                "SERA", "SITO", "SUDA", "TANA", "TELA",
+                "TOPO", "TUTA", "UOMO", "UOVA", "VAGO",
+                "VELO", "VINO", "VITA", "VOCE", "VOLI",
+                "ZONA"
+            ],
+            5: [
+                "XENON", "ZOLFO", "QUASI", "AMPIO", "BOZZA",
+                "CEFFO", "DRAGA", "ELUDA", "FIORE", "GIGLI",
+                "LICEI", "MUFFA", "NESSI", "OVVIO", "PIEVE",
+                "ACETO", "ACUME", "ALBUM", "ALICE", "ALTRO",
+                "AMARE", "AMICO", "ANIMA", "ARIDO", "ASILO",
+                "ASTRO", "AVENA", "BALLO", "BANCO", "BARCA",
+                "BELLO", "BIRRA", "BORGO", "BRAVO", "BREVE",
+                "BRUNO", "BULBO", "BURRO", "CALDO", "CAMPO",
+                "CANTO", "CARNE", "CARTA", "CEDRO", "CENNO",
+                "CERTO", "CIELO", "CINTO", "CIRCO", "CITTA",
+                "CLIMA", "COBRA", "COLPA", "CONTO", "CORDA",
+                "CORPO", "COSTA", "COTTO", "CREDO", "CROCE",
+                "DANZA", "DELTA", "DENSO", "DONNA", "DORSO",
+                "DOTTO", "DUOMO", "ETICA", "FALSO", "FANGO",
+                "FATTO", "FELCE", "FELPA", "FERRO", "FESTA",
+                "FIABA", "FIRMA", "FOLTO", "FORNO", "FORTE",
+                "FOSSO", "FRATE", "FRENO", "FRIGO", "FURBO",
+                "GAMBA", "GATTO", "GELSO", "GENIO", "GENTE",
+                "GESTO", "GIOCO", "GOMMA", "GRANO", "GRAVE",
+                "GRIDO", "GUIDA", "ISOLA", "LADRO", "LARGO",
+                "LATTE", "LEGNO", "LETTO", "LIBRO", "LIMBO",
+                "LOTTA", "MADRE", "MAGRO", "MARCA", "MASSA",
+                "MATTO", "MELMA", "MENTE", "MERCE", "METRO",
+                "MICIO", "MIELE", "MOLTO", "MONDO", "MONTE",
+                "MORBO", "MORSA", "MOSSA", "MOTTO", "NINFA",
+                "NOTTE", "OCCHI", "ODORE", "OLIVA", "OMBRA",
+                "ORATA", "ORMAI", "OSARE", "OSTIA", "PACCO",
+                "PADRE", "PAESE", "PALCO", "PALLA", "PALMA",
+                "PANCA", "PANDA", "PAPPA", "PARCO", "PARTE",
+                "PASTA", "PATTO", "PAURA", "PEGNO", "PELLE",
+                "PENNA", "PERLA", "PESCA", "PIANO", "PIEDE",
+                "PIEGA", "PIENA", "PINZA", "PISTA", "PIZZA",
+                "POETA", "POLLO", "POMPA", "PONTE", "PORTA",
+                "POSTO", "PRATO", "PREDA", "PREGO", "PRIMO",
+                "PROVA", "PUNTO", "QUOTA", "RADIO", "RAGNO",
+                "RAMPA", "REGNO", "RENNA", "RESTO", "RICCO",
+                "RISMA", "RISSA", "RITMO", "ROBOT", "ROMBO",
+                "RONDA", "ROSSO", "SACCO", "SALDO", "SALTO",
+                "SALVE", "SANTO", "SASSO", "SCALA", "SCALO",
+                "SCENA", "SCOPA", "SCURO", "SEDIA", "SEGNO",
+                "SELVA", "SENSO", "SERIO", "SERVO", "SETTA",
+                "SIGLA", "SOGNO", "SOLCO", "SONNO", "SORTE",
+                "SPADA", "SPESA", "SPORT", "STADI", "STATO",
+                "STILE", "STIMA", "STIVA", "STOLA", "SUONO",
+                "SUPER", "TACCO", "TALPA", "TANGO", "TAPPO",
+                "TARDO", "TASTO", "TEMPO", "TENDA", "TERZO",
+                "TESTA", "TETTO", "TIGRE", "TINTA", "TIRSO",
+                "TOLTO", "TONDO", "TORRE", "TRAMA", "TRENO",
+                "TRIBU", "TRONO", "TROTA", "TURNO", "UNICO",
+                "VALLE", "VASTO", "VERDE", "VERSO", "VETRO",
+                "VILLA", "VISTA", "VOLPE", "VOTAR", "ZAMPA",
+                "ZEBRA", "ZITTO", "ZUPPA"
+            ],
+            6: [
+                "ABISSO", "IGNAVO", "ONESTO", "SANGUE",
+                "SQUAMA", "UTOPIA", "BRULLO", "CHIOSA",
+                "DEDALO", "EMPITO", "BIANCO", "CENTRO",
+                "DIVANO", "ESTATE", "SFINGE", "FLUTTO",
+                "IMBUTO", "ACACIA", "ACCISA", "ACERBO",
+                "ADATTO", "AFFARE", "AFFETTO", "AGENTE",
+                "ALBERO", "ALCOVA", "ALLARME", "AMICHE",
+                "ANANAS", "ANATRA", "ANTICO", "APERTA",
+                "APOLLO", "APPENA", "ARATRO", "ARGINE",
+                "ARMATA", "ARTICO", "ASTUTO", "ATLETA",
+                "AUTORE", "AVANTI", "AZIONE", "BACINO",
+                "BALENA", "BARILE", "BOLIDE", "BRANCO",
+                "BREZZA", "BRONZO", "CABINA", "CADERE",
+                "CADUTA", "CALCIO", "CALORE", "CAMERA",
+                "CAPITA", "CARICA", "CASINO", "CASTRO",
+                "CELARE", "CENERE", "CHIAMO", "CHIAVE",
+                "CHIEDO", "CHIESA", "CHIODO", "CINEMA",
+                "CINQUE", "CITARE", "CLASSE", "COLORE",
+                "COMETA", "COMICO", "COMODO", "CORONA",
+                "CREARE", "CUPOLA", "CURARE", "CURATO",
+                "DEBOLE", "DECISO", "DECORO", "DENTRO",
+                "DIFESA", "DONARE", "DOVEVA", "DRITTO",
+                "DURATA", "ELENCO", "ENORME", "ESATTO",
+                "ESISTE", "ESSERE", "ESTESO"
+            ]
+        };
 
         const MAX_TRIES = 6;
         let WORD_LENGTH = 5;
@@ -346,6 +339,7 @@
 
         document.getElementById("global-points").innerHTML = `🪙 ${stats.points}`;
         localStorage.setItem("points_Word Rush", stats.points);
+        
         const board = document.getElementById("board");
         const keyboard = document.getElementById("keyboard");
         const messageBox = document.getElementById("message");
@@ -355,6 +349,16 @@
             ["A", "S", "D", "F", "G", "H", "J", "K", "L"],
             ["ENTER", "Z", "X", "C", "V", "B", "N", "M", "DEL"]
         ];
+
+        function inviaVittoriaAlHub(puntiBonus = 50) {
+            const target = window.opener || (window.parent !== window ? window.parent : null);
+            if (target) {
+                target.postMessage({
+                    gameKey: 'WORD-RUSH',
+                    points: puntiBonus
+                }, '*');
+            }
+        }
 
         function startGame(length) {
             WORD_LENGTH = length;
@@ -501,23 +505,24 @@
             stats.played++;
             
             let pointsGained = 0;
-           if (isWin) {
-    stats.wins++;
-    stats.currentStreak++;
-    if (stats.currentStreak > stats.maxStreak) stats.maxStreak = stats.currentStreak;
-    
-    const difficultyMultiplier = WORD_LENGTH - 3;
-    const basePoints = (MAX_TRIES - currentGuessIndex) * 15;
-    pointsGained = basePoints * difficultyMultiplier;
-    
-    stats.points += pointsGained;
+            if (isWin) {
+                stats.wins++;
+                stats.currentStreak++;
+                if (stats.currentStreak > stats.maxStreak) stats.maxStreak = stats.currentStreak;
+                
+                const difficultyMultiplier = WORD_LENGTH - 3;
+                const basePoints = (MAX_TRIES - currentGuessIndex) * 15;
+                pointsGained = basePoints * difficultyMultiplier;
+                
+                stats.points += pointsGained;
 
-    let winsRUSH = parseInt(localStorage.getItem("wins_Word Rush")) || 0;
-    localStorage.setItem("wins_Word Rush", winsRUSH + 1);
+                let winsRUSH = parseInt(localStorage.getItem("wins_Word Rush")) || 0;
+                localStorage.setItem("wins_Word Rush", winsRUSH + 1);
 
-    // Invia i punti all'Hub
-    inviaVittoriaAlHub(pointsGained || 100);
-}
+                inviaVittoriaAlHub(pointsGained || 100);
+            } else {
+                stats.currentStreak = 0;
+            }
 
             localStorage.setItem('Word RushStats', JSON.stringify(stats));
             localStorage.setItem("points_Word Rush", stats.points);
@@ -601,15 +606,6 @@
                 handleInput(e.key.toUpperCase());
             }
         });
-        function inviaVittoriaAlHub(puntiBonus = 50) {
-  const target = window.opener || (window.parent !== window ? window.parent : null);
-  if (target) {
-    target.postMessage({
-      gameKey: 'WORD-RUSH',
-      points: puntiBonus
-    }, '*');
-  }
-}
     </script>
 </body>
 </html>
